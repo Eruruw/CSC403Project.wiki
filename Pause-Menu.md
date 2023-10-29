@@ -1,0 +1,2 @@
+The pause menu that when the player pressed the P button on the keyboard opens the pause menu.
+![Sprint 1 Pause menu](https://github.com/Eruruw/CSC403Project/assets/87879401/70427fb5-875b-4777-afae-b3a2184dc203)
