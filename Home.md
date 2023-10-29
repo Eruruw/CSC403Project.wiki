@@ -1,2 +1,2 @@
 # Home
-General *IMPORTANT* `Information`
+*General* **IMPORTANT** `Information`
