@@ -1,2 +1,2 @@
 # Home
-General **Information
+General 'Information'
