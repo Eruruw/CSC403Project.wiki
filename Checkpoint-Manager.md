@@ -1,4 +1,4 @@
-# Checkpoint Manager
+# Level Completion
 In order to save and load level completion data, CheckpointManager.cs was created to house the methods used to save and load the data. Also, a file called, checkpoint.json, was inserted into the data folder to give the checkpoint manager a file to read and write from/to.
                                            
                         {                                                                                                                 checkpoint.json
