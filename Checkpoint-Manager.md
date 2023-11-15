@@ -46,3 +46,6 @@ In order to save and load level completion data, CheckpointManager.cs was create
 
           var loadedCompletion = CheckpointManager.LoadLevelCompletion();
           bool isLevel1Complete = loadedCompletion.ContainsKey("Level1") ? loadedCompletion["Level1"] : false;
+***
+
+# Inventory
