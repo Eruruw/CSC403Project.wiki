@@ -99,6 +99,7 @@ Each item in the game must have its own class that inherits from ObtainableItem.
     }
 
 # Item Class
+
 As stated above, each item needs its own class. Inside the class Potion, it is given a name that can be used to find separate stacks of the same name. Also, the maximum stackable quantity for individual items can be adjusted.  
 
     public class Potion : ObtainableItem
